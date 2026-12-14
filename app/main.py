@@ -14,7 +14,7 @@ model = joblib.load(MODEL_PATH)
 metadata = json.loads(METADATA_PATH.read_text(encoding="utf-8"))
 CLASS_NAMES = metadata["classes"]
 
-app = FastAPI(title="Iris classifier", version="1.0.0")
+app = FastAPI(title="Iris classifier", version="2.0.0")
 
 
 # Validation des données d'entrée

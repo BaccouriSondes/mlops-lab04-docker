@@ -27,9 +27,10 @@ def main():
 
     # 3. Entraînement
     model = RandomForestClassifier(
-        n_estimators=100,
-        random_state=42
-    )
+    n_estimators=300,
+    max_depth=4,
+    random_state=42
+)
     model.fit(X_train, y_train)
 
     # 4. Évaluation
